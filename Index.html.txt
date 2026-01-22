@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Space | Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 40px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #2563eb, #0ea5e9);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #38bdf8;
+      margin-bottom: 15px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #1e293b;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #60a5fa;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #020617;
+      color: #94a3b8;
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Digital Space</h1>
+    <p>Simple. Creative. Professional Portfolio</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      Welcome to Digital Space.  
+      This portfolio showcases my skills, projects, and creative work.
+      I focus on clean design, simplicity, and modern digital solutions.
+    </p>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Project One</h3>
+        <p>Brief description of your project goes here.</p>
+      </div>
+
+      <div class="card">
+        <h3>Project Two</h3>
+        <p>Brief description of your project goes here.</p>
+      </div>
+
+      <div class="card">
+        <h3>Project Three</h3>
+        <p>Brief description of your project goes here.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      Email: <a href="mailto:yourname@email.com">yourname@email.com</a><br/>
+      Instagram | LinkedIn | GitHub
+    </p>
+  </section>
+
+  <footer>
+    © 2026 Digital Space. All rights reserved.
+  </footer>
+
+</body>
+</html>
